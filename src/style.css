@@ -38,3 +38,41 @@ body {
 .bit-consumed   { background: #0a0f1e; color: #1e293b; border-color: #0f172a; }
 .bit-result     { background: #713f12; color: #fbbf24; border-color: #f59e0b;
                   box-shadow: 0 0 20px #f59e0b60; }
+
+/* ── tela "por que funciona" (classes compartilhadas) ─────────── */
+.why-panel {
+  background: #0d1628;
+  border: 1.5px solid #1e293b;
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.why-label {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #475569;
+  text-transform: uppercase;
+  font-family: 'Inter', sans-serif;
+}
+
+.why-p {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: #94a3b8;
+  max-width: 68ch;
+}
+.why-p strong { color: #e2e8f0; font-weight: 600; }
+.why-p em { color: #cbd5e1; font-style: italic; }
+
+.why-k {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85em;
+  color: #93c5fd;
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 4px;
+  padding: 1px 5px;
+  white-space: nowrap;
+}
